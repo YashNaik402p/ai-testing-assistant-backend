@@ -4,7 +4,7 @@ An LLM-powered backend that analyzes uploaded source code and generates quality
 reports, test cases, security audits and documentation.
 
 **Live demo:** https://ai-testing-assistant-frontend.onrender.com
-**Demo login:** `bob` / `bob123`
+**Demo login:** `bob@gmail.com` / `bob123`
 *(The free server sleeps when idle, so the first load can take 30-60 seconds.)*
 
 ## Features
